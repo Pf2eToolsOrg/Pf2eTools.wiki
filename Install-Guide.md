@@ -10,7 +10,7 @@ Below are instructions on how to do so, categorized by devices on which these in
 You can find out how to open the terminal (command prompt) on Windows [here](https://www.freecodecamp.org/news/how-to-open-the-command-prompt-in-windows-10/).
 
 ### Node.js
-1. Install [Node.js](https://nodejs.org/en/download/)
+1. Install [Node.js](https://nodejs.org/en/download/).
 2. Open the terminal (Command Prompt) and navigate to the Pf2eTools folder. The command to do so is `cd` (ex. `cd C:\Users\user\Downloads`).
 3. Install [http-server](https://www.npmjs.com/package/http-server) package. The command to do so is `npm install http-server -g`. `-g` will install the package globally.
 4. Run the following command: `npm run serve:dev`. This runs a pre-made command in Pf2eTools to host the server.
@@ -26,8 +26,7 @@ You can also add flags such as `-o` to automatically open the site in browser or
 ### Python
 1. Install [Python](https://www.python.org/downloads/) (preinstalled in Mac).
 2. Open the terminal (Command Prompt) and navigate to the Pf2eTools folder. The command to do so is `cd folder` (ex. `cd C:\Users\user\Downloads`).
-3. Type and run `python -m http.server`    
-You may use `python -m SimpleHTTPServer` if using Python 2.x.
+3. Type and run `python -m http.server`. You may use `python -m SimpleHTTPServer` if you're using Python 2.x.
 4. Open [http://localhost/](http://localhost) in your browser.
 
 ## Android
