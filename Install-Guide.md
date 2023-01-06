@@ -2,7 +2,7 @@ Pf2eTools has no API and little to no backend, meaning the installation process 
 Below are instructions on how to do so, categorized by devices on which these instructions can be used on.
 
 ## PC / Server Install
-1. Download Pf2eTools, either through unzipping the downloads on the [Releases](https://github.com/Pf2eTools/Pf2eTools.github.io/releases) page, or by [cloning the Github repository](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop).
+1. Download Pf2eTools, either through unzipping the downloads on the [Releases](https://github.com/Pf2eToolsOrg/Pf2eTools.github.io/releases) page, or by [cloning the Github repository](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop).
 2. Run a webserver. Below is a list of simple and known webservers or ways to create a webserver, but any will suffice.
 
 **Note that turning off the command line in which the webserver is running will also turn off the site.**
