@@ -4,8 +4,10 @@ Below are instructions on how to do so, categorized by devices on which these in
 ## PC / Server Install
 1. Download Pf2eTools, either through unzipping the downloads on the [Releases](https://github.com/Pf2eTools/Pf2eTools.github.io/releases) page, or by [cloning the Github repository](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop).
 2. Run a webserver. Below is a list of simple and known webservers or ways to create a webserver, but any will suffice.
+
 **Note that turning off the command line in which the webserver is running will also turn off the site.**
-You can find out how to open the terminal (command prompt) which is needed for all of the ways listed [here](https://www.freecodecamp.org/news/how-to-open-the-command-prompt-in-windows-10/).
+
+You can find out how to open the terminal (command prompt) on Windows [here](https://www.freecodecamp.org/news/how-to-open-the-command-prompt-in-windows-10/).
 
 ### Node.js
 1. Install [Node.js](https://nodejs.org/en/download/)
