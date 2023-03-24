@@ -20,7 +20,7 @@ You can find out how to open the terminal (command prompt) on Windows [here](htt
 1. Download [devd](https://github.com/cortesi/devd/releases) and move it to the Pf2eTools folder.
 2. Open the terminal (Command Prompt) and navigate to the Pf2eTools folder. The command to do so is `cd` (ex. `cd C:\Users\userName\Downloads`).
 3. Type and run `".\devd.exe" .`   
-You can also add flags such as `-o` to automatically open the site in browser or `-l` to live-reload. See [devd's README](https://github.com/cortesi/devd#readme). 
+You can also add flags such as `-o` to automatically open the site in browser or `-l` to live-reload. See [devd's README](https://github.com/cortesi/devd#readme) for more information. 
 4. Open [localhost](http://localhost) to access the site.
 
 ### Python
