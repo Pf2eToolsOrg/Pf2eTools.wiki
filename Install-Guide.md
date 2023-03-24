@@ -24,7 +24,7 @@ You can also add flags such as `-o` to automatically open the site in browser or
 4. Open [localhost](http://localhost) to access the site.
 
 ### Python
-1. Install [Python](https://www.python.org/downloads/) (preinstalled in Mac).
+1. Install [Python](https://www.python.org/downloads/) (preinstalled on Mac and Ubuntu).
 2. Open the terminal (Command Prompt) and navigate to the Pf2eTools folder. The command to do so is `cd folder` (ex. `cd C:\Users\userName\Downloads`).
 3. Type and run `python -m http.server`. You may use `python -m SimpleHTTPServer` if you're using Python 2.x.
 4. Open [http://localhost/](http://localhost) in your browser.
