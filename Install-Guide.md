@@ -6,15 +6,15 @@ Below are instructions on how to do so, categorized by devices on which these in
 2. Run `npm run build` in a terminal (Command Prompt) inside the Pf2eTools folder to build the website.
 3. Run a webserver. Below is a list of simple and known webservers or ways to create a webserver, but any will suffice.
 
-**Note that turning off the command line in which the webserver is running will also turn off the site.**
+**Note that closing the terminal in which the webserver is running will also turn off the site.**
 
 You can find out how to open the terminal (command prompt) on Windows [here](https://www.freecodecamp.org/news/how-to-open-the-command-prompt-in-windows-10/).
 
-### Node.js
+### Node.js (recommended)
 1. Install [Node.js](https://nodejs.org/en/download/).
 2. Open the terminal (Command Prompt) and navigate to the Pf2eTools folder. The command to do so is `cd` (ex. `cd C:\Users\userName\Downloads`).
-3. Install [http-server](https://www.npmjs.com/package/http-server) package. The command to do so is `npm install http-server -g`. `-g` will install the package globally.
-4. Run the following command: `npm run serve:dev`. This runs a pre-made command in Pf2eTools to host the server.
+3. Run `npm i` to install the dependencies, followed by `npm run build`.
+4. Run `npm run serve:dev` to launch the server.
 5. Open [localhost:8080](http://localhost:8080) in your browser.
 
 ### Devd
