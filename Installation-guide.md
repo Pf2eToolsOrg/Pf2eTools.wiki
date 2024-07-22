@@ -32,7 +32,7 @@ You can also install the site on [Android](#android-installation).
 
 You have two options to download the site. You can either use the command-line tool [Git](https://git-scm.com/), or you can simply download everything from the [Releases](https://github.com/Pf2eToolsOrg/Pf2eTools/releases) page.
 
-The benefit of using [Git](https://git-scm.com/) is that you can handle updates much more smoothly, as well as preview unreleased test versions. The benefit of downloading a the [release](https://github.com/Pf2eToolsOrg/Pf2eTools/releases) is that it's marginally more lightweight (we're talking a few MBs), and you don't need to install [Git](https://git-scm.com/).
+The benefit of using [Git](https://git-scm.com/) is that you can handle updates much more smoothly, as well as preview unreleased test versions. The benefit of downloading a the [release](https://github.com/Pf2eToolsOrg/Pf2eTools/releases) is that it's marginally more lightweight (we're talking about ~30 MB less), and you don't need to install [Git](https://git-scm.com/).
 
 ### `git clone` (recommended)
 
@@ -89,8 +89,7 @@ Bear in mind that this guide teaches you how to run the website _in the foregrou
 
 If you cloned the repository via [Git](https://git-scm.com/), simply run `git pull` from within that directory followed by `npm i` and then `npm run build`. **Note:** this will pull the latest, potentially unreleased version of the site, if changes have already been made since the last release. Although bugs are rare, they may occur! [Let us know](https://discord.gg/2hzNxErtVu) if you find anything unexpected.
 
-If you downloaded the `.zip` release file from the [Releases](https://github.com/Pf2eToolsOrg/Pf2eTools/releases) page, delete it. Redownload the new package as if starting from scratch, although you can typically skip reinstalling [Node.js](https://nodejs.org/en/download/).
-
+If you downloaded the `.zip` release file from the [Releases](https://github.com/Pf2eToolsOrg/Pf2eTools/releases) page, delete it. Re-download the new package as if starting from scratch, although you can typically skip reinstalling [Node.js](https://nodejs.org/en/download/).
 
 # Extensions
 
@@ -106,5 +105,5 @@ Once you've got the site running, you might be interested in customising things 
 
 1. Download and extract the `Pf2eTools-v###.zip` archive from the [Releases](https://github.com/Pf2eToolsOrg/Pf2eTools/releases) page. **Note:** neither this directory nor any enclosing directory may contain contain a `#` or `&` character in its name.
 2. Install a web-server application, such as [Tiny Web Server](https://play.google.com/store/apps/details?id=ar.com.lrusso.tinywebserver).
-3. In the web-server application, hange the server's directory to your extracted `Pf2eTools` directory.
+3. In the web-server application, change the server's directory to your extracted `Pf2eTools` directory.
 4. Turn on the server and open [localhost:8080](http://localhost:8080) in a browser. If you changed the port number, modify the `8080` with your chosen port.
